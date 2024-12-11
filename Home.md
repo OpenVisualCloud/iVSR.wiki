@@ -1,4 +1,4 @@
-## Welcome to the iVSR (Video-Super-Resolution) wiki!
+## Welcome to the iVSR wiki!
 
 iVSR aims to facilitate AI media processing with exceptional quality and performance on Intel's hardware.
 
